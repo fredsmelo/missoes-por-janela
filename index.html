@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>Checklist do soldado · arquivado</title>
+<meta name="description" content="Resumo não oficial das missões de canais de WhatsApp de apoio ao Lula, no ar de 22/10 a 4/12/2026. Arquivado.">
+<meta property="og:title" content="Checklist do soldado · arquivado">
+<meta property="og:description" content="Como foi, em quatro perguntas.">
+<meta property="og:url" content="https://checklistdosoldado.com.br/">
+<style>
+:root{--bg:#f6f4ef;--surface:#fff;--text:#1c1b19;--muted:#5c5850;--line:#e0dbd0;--accent:#0b6b66;--accent-ink:#fff;
+--chip:#ece6da;--bar:#00897b;--stop-bg:#fde7e4;--stop-ink:#7a1d12;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121211;--surface:#1c1c1a;--text:#ecebe7;
+--muted:#a8a49b;--line:#33322e;--accent:#4cc3b8;--accent-ink:#0c1a19;--chip:#2a2926;--bar:#2fa89c;--stop-bg:#3d1713;
+--stop-ink:#f7b8ad;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121211;--surface:#1c1c1a;--text:#ecebe7;--muted:#a8a49b;--line:#33322e;--accent:#4cc3b8;
+--accent-ink:#0c1a19;--chip:#2a2926;--bar:#2fa89c;--stop-bg:#3d1713;--stop-ink:#f7b8ad;color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+"Helvetica Neue",Arial,sans-serif}
+.pag{max-width:680px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:30px;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
+.selo{display:inline-block;background:var(--stop-bg);color:var(--stop-ink);font-weight:700;font-size:14px;
+border-radius:999px;padding:4px 12px;margin:0 0 14px}
+.lead{font-size:19px;margin:0 0 10px}
+.nota{color:var(--muted);font-size:15px;margin:0 0 6px}
+.aar{border-top:1px solid var(--line);margin-top:26px;padding-top:6px}
+.aar-intro{color:var(--muted);font-size:15px;margin:14px 0 0}
+h2{font-size:22px;line-height:1.25;margin:28px 0 10px;display:flex;gap:10px;align-items:baseline}
+h2 .n{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);
+color:var(--accent-ink);font-size:16px}
+h3{font-size:17px;margin:22px 0 6px}
+p{margin:0 0 10px}
+ul{margin:0 0 10px;padding-left:20px}
+li{margin:0 0 6px}
+.cartoes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 6px}
+.cartao{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.cartao b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.cartao span{display:block;color:var(--muted);font-size:14px;line-height:1.35;margin-top:4px}
+.bloco{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;margin:16px 0}
+.bloco h3{margin:0 0 2px}
+.bloco .sub{color:var(--muted);font-size:14px;margin:0 0 8px}
+.graf{display:block;width:100%;height:auto;overflow:visible}
+.graf .grade{stroke:var(--line);stroke-width:1}
+.graf .base{stroke:var(--muted);stroke-width:1}
+.graf .eixo{fill:var(--muted);font-size:9px}
+.graf .rotulo{fill:var(--text);font-size:9.5px;font-weight:600}
+.graf .barra{fill:var(--bar)}
+.graf .marco{stroke:var(--muted);stroke-width:1;stroke-dasharray:3 3}
+.graf .alvo{fill:transparent;cursor:default}
+.graf .alvo:hover,.graf .alvo.ativo{fill:var(--chip);opacity:.55}
+.dica{position:absolute;pointer-events:none;background:var(--text);color:var(--bg);font-size:13px;font-weight:600;
+padding:4px 8px;border-radius:8px;white-space:nowrap;transform:translate(-50%,-100%);display:none}
+.graf-caixa{position:relative}
+.tabela{margin-top:8px;font-size:14px}
+.tabela summary{cursor:pointer;color:var(--accent);font-weight:600}
+.tabela table{border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}
+.tabela td,.tabela th{border-bottom:1px solid var(--line);padding:3px 14px 3px 0;text-align:left}
+.fluxo{list-style:none;padding:0;margin:10px 0 6px;display:grid;gap:8px}
+.fluxo li{display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:center;background:var(--bg);
+border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0;position:relative}
+.fluxo li+li::before{content:"↓";position:absolute;top:-17px;left:24px;color:var(--muted);font-size:14px}
+.fluxo .ic{font-size:26px;text-align:center}
+.fluxo b{display:block}
+.fluxo span{color:var(--muted);font-size:14px}
+@media (min-width:620px){.fluxo{grid-template-columns:repeat(4,1fr)}.fluxo li{grid-template-columns:1fr;text-align:center}
+.fluxo li+li::before{content:"→";top:50%;left:-13px;transform:translateY(-50%)}}
+.prints{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.prints figure{margin:0}
+.prints img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.prints figcaption{color:var(--muted);font-size:13px;line-height:1.35;margin-top:6px}
+@media (max-width:520px){.prints{grid-template-columns:repeat(2,minmax(0,1fr))}.prints figure:last-child{grid-column:span 2;
+max-width:50%;justify-self:center}}
+blockquote{margin:14px 0;padding:12px 16px;border-left:4px solid var(--accent);background:var(--surface);border-radius:0 12px 12px 0;
+font-size:19px}
+blockquote p{margin:0 0 6px}
+blockquote cite{display:block;font-style:normal;color:var(--muted);font-size:14px}
+a{color:var(--accent)}
+.fecho{font-size:19px;font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px;color:var(--muted);font-size:14px}
+footer p{margin:0 0 6px}
+</style>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "8b60ff50ba45454a9cbb5033ce00b1dc"}'></script>
+</head>
+<body>
+<main class="pag">
+<header>
+<p class="selo">Arquivado</p>
+<h1>Checklist do soldado</h1>
+<p class="lead">Na eleição de 2026, este site fazia uma coisa só: mostrar qual era a missão.</p>
+<p>Ele lia canais de WhatsApp de apoio ao Lula. E resumia tudo em manhã, tarde e noite. Atualizou sozinho de 22 de outubro a 4 de dezembro. Agora está arquivado.</p>
+<p class="nota">Nunca foi oficial. Na dúvida, sempre valeu o que estava no canal.</p>
+</header>
+
+<section class="aar">
+<p class="aar-intro">No Exército, missão encerrada vira revisão pós-ação: quatro perguntas, sem rodeio.</p>
+
+<h2><span class="n">1</span>O que era pra acontecer</h2>
+<p>O canal EXÉRCITO DO LULA tinha 8,8 milhões de seguidores. Chegavam dezenas de mensagens por dia, muitas em áudio. A missão de verdade sumia no meio do resto.</p>
+<p>A ideia era abrir o celular e ver só o que fazer. Com o link pronto e um botão de “Feito”.</p>
+
+<h2><span class="n">2</span>O que aconteceu</h2>
+<p>Funcionou. Sozinho, dia e noite, em dois canais.</p>
+<div class="cartoes">
+<div class="cartao"><b>278</b><span>missões resumidas, nos dois canais</span></div>
+<div class="cartao"><b>29</b><span>missões num dia só: 22 de outubro</span></div>
+<div class="cartao"><b>160</b><span>áudios transcritos. Duas horas e meia que ninguém precisou ouvir pra saber a missão</span></div>
+<div class="cartao"><b>1,6 min</b><span>entre a mensagem sair no canal e o robô ler, na metade das vezes</span></div>
+<div class="cartao"><b>US$ 10</b><span>de inteligência artificial, somando tudo</span></div>
+<div class="cartao"><b>0</b><span>registros de quem cumpriu o quê. O “Feito” ficava só no seu celular</span></div>
+</div>
+
+<div class="bloco">
+<h3>Como funcionava</h3>
+<ol class="fluxo">
+<li><span class="ic" aria-hidden="true">📣</span><div><b>O canal posta</b><span>texto, card ou áudio</span></div></li>
+<li><span class="ic" aria-hidden="true">💻</span><div><b>Um Mac em casa lê</b><span>como qualquer seguidor, e passa os áudios para texto</span></div></li>
+<li><span class="ic" aria-hidden="true">✍️</span><div><b>A IA resume</b><span>só o que o canal pediu</span></div></li>
+<li><span class="ic" aria-hidden="true">📱</span><div><b>O site se atualiza</b><span>manhã, tarde e noite</span></div></li>
+</ol>
+<p class="sub">Ninguém apertava botão. Do canal ao site, em poucos minutos.</p>
+</div>
+
+<div class="bloco">
+<h3 id="graf-tit">Missões por dia</h3>
+<p class="sub" id="graf-sub">Os dois canais somados, de 20/10 a 4/12. Antes da eleição: 21 por dia. Depois: 4.</p>
+<div class="graf-caixa"><svg class="graf" viewBox="0 0 360 176" role="img" aria-labelledby="graf-tit graf-sub"><line class="grade" x1="26" x2="356" y1="103.3" y2="103.3"/><text class="eixo" x="21" y="106.8" text-anchor="end">10</text><line class="grade" x1="26" x2="356" y1="60.7" y2="60.7"/><text class="eixo" x="21" y="64.2" text-anchor="end">20</text><line class="grade" x1="26" x2="356" y1="18.0" y2="18.0"/><text class="eixo" x="21" y="21.5" text-anchor="end">30</text><line class="base" x1="26" x2="356" y1="146" y2="146"/><path class="barra" d="M27.00,146 V84.00 Q27.00,82.00 29.00,82.00 H30.17 Q32.17,82.00 32.17,84.00 V146 Z"/><rect class="alvo" x="26.00" y="4" width="7.17" height="142" data-rot="20/10: 15 missões"><title>20/10: 15 missões</title></rect><text class="eixo" x="29.6" y="160" text-anchor="middle">20/10</text><path class="barra" d="M34.17,146 V79.73 Q34.17,77.73 36.17,77.73 H37.35 Q39.35,77.73 39.35,79.73 V146 Z"/><rect class="alvo" x="33.17" y="4" width="7.17" height="142" data-rot="21/10: 16 missões"><title>21/10: 16 missões</title></rect><path class="barra" d="M41.35,146 V24.27 Q41.35,22.27 43.35,22.27 H44.52 Q46.52,22.27 46.52,24.27 V146 Z"/><rect class="alvo" x="40.35" y="4" width="7.17" height="142" data-rot="22/10: 29 missões"><title>22/10: 29 missões</title></rect><text class="rotulo" x="47.9" y="18.3" text-anchor="start">29 em 22/10</text><path class="barra" d="M48.52,146 V37.07 Q48.52,35.07 50.52,35.07 H51.70 Q53.70,35.07 53.70,37.07 V146 Z"/><rect class="alvo" x="47.52" y="4" width="7.17" height="142" data-rot="23/10: 26 missões"><title>23/10: 26 missões</title></rect><path class="barra" d="M55.70,146 V62.67 Q55.70,60.67 57.70,60.67 H58.87 Q60.87,60.67 60.87,62.67 V146 Z"/><rect class="alvo" x="54.70" y="4" width="7.17" height="142" data-rot="24/10: 20 missões"><title>24/10: 20 missões</title></rect><rect class="alvo" x="61.87" y="4" width="7.17" height="142" data-rot="25/10: eleição, página congelada"><title>25/10: eleição, página congelada</title></rect><line class="marco" x1="65.5" x2="65.5" y1="40" y2="146"/><text class="rotulo" x="69.5" y="50">25/10, eleição</text><path class="barra" d="M70.04,146 V122.40 Q70.04,120.40 72.04,120.40 H73.22 Q75.22,120.40 75.22,122.40 V146 Z"/><rect class="alvo" x="69.04" y="4" width="7.17" height="142" data-rot="26/10: 6 missões"><title>26/10: 6 missões</title></rect><path class="barra" d="M77.22,146 V126.67 Q77.22,124.67 79.22,124.67 H80.39 Q82.39,124.67 82.39,126.67 V146 Z"/><rect class="alvo" x="76.22" y="4" width="7.17" height="142" data-rot="27/10: 5 missões"><title>27/10: 5 missões</title></rect><path class="barra" d="M84.39,146 V130.93 Q84.39,128.93 86.39,128.93 H87.57 Q89.57,128.93 89.57,130.93 V146 Z"/><rect class="alvo" x="83.39" y="4" width="7.17" height="142" data-rot="28/10: 4 missões"><title>28/10: 4 missões</title></rect><path class="barra" d="M91.57,146 V101.07 Q91.57,99.07 93.57,99.07 H94.74 Q96.74,99.07 96.74,101.07 V146 Z"/><rect class="alvo" x="90.57" y="4" width="7.17" height="142" data-rot="29/10: 11 missões"><title>29/10: 11 missões</title></rect><path class="barra" d="M98.74,146 V130.93 Q98.74,128.93 100.74,128.93 H101.91 Q103.91,128.93 103.91,130.93 V146 Z"/><rect class="alvo" x="97.74" y="4" width="7.17" height="142" data-rot="30/10: 4 missões"><title>30/10: 4 missões</title></rect><path class="barra" d="M105.91,146 V143.73 Q105.91,141.73 107.91,141.73 H109.09 Q111.09,141.73 111.09,143.73 V146 Z"/><rect class="alvo" x="104.91" y="4" width="7.17" height="142" data-rot="31/10: 1 missão"><title>31/10: 1 missão</title></rect><path class="barra" d="M113.09,146 V118.13 Q113.09,116.13 115.09,116.13 H116.26 Q118.26,116.13 118.26,118.13 V146 Z"/><rect class="alvo" x="112.09" y="4" width="7.17" height="142" data-rot="1/11: 7 missões"><title>1/11: 7 missões</title></rect><text class="eixo" x="115.7" y="160" text-anchor="middle">1/11</text><path class="barra" d="M120.26,146 V126.67 Q120.26,124.67 122.26,124.67 H123.43 Q125.43,124.67 125.43,126.67 V146 Z"/><rect class="alvo" x="119.26" y="4" width="7.17" height="142" data-rot="2/11: 5 missões"><title>2/11: 5 missões</title></rect><path class="barra" d="M127.43,146 V88.27 Q127.43,86.27 129.43,86.27 H130.61 Q132.61,86.27 132.61,88.27 V146 Z"/><rect class="alvo" x="126.43" y="4" width="7.17" height="142" data-rot="3/11: 14 missões"><title>3/11: 14 missões</title></rect><path class="barra" d="M134.61,146 V113.87 Q134.61,111.87 136.61,111.87 H137.78 Q139.78,111.87 139.78,113.87 V146 Z"/><rect class="alvo" x="133.61" y="4" width="7.17" height="142" data-rot="4/11: 8 missões"><title>4/11: 8 missões</title></rect><path class="barra" d="M141.78,146 V109.60 Q141.78,107.60 143.78,107.60 H144.96 Q146.96,107.60 146.96,109.60 V146 Z"/><rect class="alvo" x="140.78" y="4" width="7.17" height="142" data-rot="5/11: 9 missões"><title>5/11: 9 missões</title></rect><path class="barra" d="M148.96,146 V143.73 Q148.96,141.73 150.96,141.73 H152.13 Q154.13,141.73 154.13,143.73 V146 Z"/><rect class="alvo" x="147.96" y="4" width="7.17" height="142" data-rot="6/11: 1 missão"><title>6/11: 1 missão</title></rect><path class="barra" d="M156.13,146 V143.73 Q156.13,141.73 158.13,141.73 H159.30 Q161.30,141.73 161.30,143.73 V146 Z"/><rect class="alvo" x="155.13" y="4" width="7.17" height="142" data-rot="7/11: 1 missão"><title>7/11: 1 missão</title></rect><path class="barra" d="M163.30,146 V135.20 Q163.30,133.20 165.30,133.20 H166.48 Q168.48,133.20 168.48,135.20 V146 Z"/><rect class="alvo" x="162.30" y="4" width="7.17" height="142" data-rot="8/11: 3 missões"><title>8/11: 3 missões</title></rect><rect class="alvo" x="169.48" y="4" width="7.17" height="142" data-rot="9/11: 0 missões"><title>9/11: 0 missões</title></rect><path class="barra" d="M177.65,146 V139.47 Q177.65,137.47 179.65,137.47 H180.83 Q182.83,137.47 182.83,139.47 V146 Z"/><rect class="alvo" x="176.65" y="4" width="7.17" height="142" data-rot="10/11: 2 missões"><title>10/11: 2 missões</title></rect><path class="barra" d="M184.83,146 V109.60 Q184.83,107.60 186.83,107.60 H188.00 Q190.00,107.60 190.00,109.60 V146 Z"/><rect class="alvo" x="183.83" y="4" width="7.17" height="142" data-rot="11/11: 9 missões"><title>11/11: 9 missões</title></rect><path class="barra" d="M192.00,146 V113.87 Q192.00,111.87 194.00,111.87 H195.17 Q197.17,111.87 197.17,113.87 V146 Z"/><rect class="alvo" x="191.00" y="4" width="7.17" height="142" data-rot="12/11: 8 missões"><title>12/11: 8 missões</title></rect><path class="barra" d="M199.17,146 V130.93 Q199.17,128.93 201.17,128.93 H202.35 Q204.35,128.93 204.35,130.93 V146 Z"/><rect class="alvo" x="198.17" y="4" width="7.17" height="142" data-rot="13/11: 4 missões"><title>13/11: 4 missões</title></rect><path class="barra" d="M206.35,146 V135.20 Q206.35,133.20 208.35,133.20 H209.52 Q211.52,133.20 211.52,135.20 V146 Z"/><rect class="alvo" x="205.35" y="4" width="7.17" height="142" data-rot="14/11: 3 missões"><title>14/11: 3 missões</title></rect><rect class="alvo" x="212.52" y="4" width="7.17" height="142" data-rot="15/11: 0 missões"><title>15/11: 0 missões</title></rect><text class="eixo" x="216.1" y="160" text-anchor="middle">15/11</text><path class="barra" d="M220.70,146 V135.20 Q220.70,133.20 222.70,133.20 H223.87 Q225.87,133.20 225.87,135.20 V146 Z"/><rect class="alvo" x="219.70" y="4" width="7.17" height="142" data-rot="16/11: 3 missões"><title>16/11: 3 missões</title></rect><path class="barra" d="M227.87,146 V143.73 Q227.87,141.73 229.87,141.73 H231.04 Q233.04,141.73 233.04,143.73 V146 Z"/><rect class="alvo" x="226.87" y="4" width="7.17" height="142" data-rot="17/11: 1 missão"><title>17/11: 1 missão</title></rect><path class="barra" d="M235.04,146 V135.20 Q235.04,133.20 237.04,133.20 H238.22 Q240.22,133.20 240.22,135.20 V146 Z"/><rect class="alvo" x="234.04" y="4" width="7.17" height="142" data-rot="18/11: 3 missões"><title>18/11: 3 missões</title></rect><path class="barra" d="M242.22,146 V109.60 Q242.22,107.60 244.22,107.60 H245.39 Q247.39,107.60 247.39,109.60 V146 Z"/><rect class="alvo" x="241.22" y="4" width="7.17" height="142" data-rot="19/11: 9 missões"><title>19/11: 9 missões</title></rect><path class="barra" d="M249.39,146 V130.93 Q249.39,128.93 251.39,128.93 H252.57 Q254.57,128.93 254.57,130.93 V146 Z"/><rect class="alvo" x="248.39" y="4" width="7.17" height="142" data-rot="20/11: 4 missões"><title>20/11: 4 missões</title></rect><path class="barra" d="M256.57,146 V122.40 Q256.57,120.40 258.57,120.40 H259.74 Q261.74,120.40 261.74,122.40 V146 Z"/><rect class="alvo" x="255.57" y="4" width="7.17" height="142" data-rot="21/11: 6 missões"><title>21/11: 6 missões</title></rect><path class="barra" d="M263.74,146 V143.73 Q263.74,141.73 265.74,141.73 H266.91 Q268.91,141.73 268.91,143.73 V146 Z"/><rect class="alvo" x="262.74" y="4" width="7.17" height="142" data-rot="22/11: 1 missão"><title>22/11: 1 missão</title></rect><path class="barra" d="M270.91,146 V126.67 Q270.91,124.67 272.91,124.67 H274.09 Q276.09,124.67 276.09,126.67 V146 Z"/><rect class="alvo" x="269.91" y="4" width="7.17" height="142" data-rot="23/11: 5 missões"><title>23/11: 5 missões</title></rect><path class="barra" d="M278.09,146 V139.47 Q278.09,137.47 280.09,137.47 H281.26 Q283.26,137.47 283.26,139.47 V146 Z"/><rect class="alvo" x="277.09" y="4" width="7.17" height="142" data-rot="24/11: 2 missões"><title>24/11: 2 missões</title></rect><path class="barra" d="M285.26,146 V122.40 Q285.26,120.40 287.26,120.40 H288.43 Q290.43,120.40 290.43,122.40 V146 Z"/><rect class="alvo" x="284.26" y="4" width="7.17" height="142" data-rot="25/11: 6 missões"><title>25/11: 6 missões</title></rect><path class="barra" d="M292.43,146 V130.93 Q292.43,128.93 294.43,128.93 H295.61 Q297.61,128.93 297.61,130.93 V146 Z"/><rect class="alvo" x="291.43" y="4" width="7.17" height="142" data-rot="26/11: 4 missões"><title>26/11: 4 missões</title></rect><path class="barra" d="M299.61,146 V113.87 Q299.61,111.87 301.61,111.87 H302.78 Q304.78,111.87 304.78,113.87 V146 Z"/><rect class="alvo" x="298.61" y="4" width="7.17" height="142" data-rot="27/11: 8 missões"><title>27/11: 8 missões</title></rect><path class="barra" d="M306.78,146 V122.40 Q306.78,120.40 308.78,120.40 H309.96 Q311.96,120.40 311.96,122.40 V146 Z"/><rect class="alvo" x="305.78" y="4" width="7.17" height="142" data-rot="28/11: 6 missões"><title>28/11: 6 missões</title></rect><path class="barra" d="M313.96,146 V143.73 Q313.96,141.73 315.96,141.73 H317.13 Q319.13,141.73 319.13,143.73 V146 Z"/><rect class="alvo" x="312.96" y="4" width="7.17" height="142" data-rot="29/11: 1 missão"><title>29/11: 1 missão</title></rect><path class="barra" d="M321.13,146 V143.73 Q321.13,141.73 323.13,141.73 H324.30 Q326.30,141.73 326.30,143.73 V146 Z"/><rect class="alvo" x="320.13" y="4" width="7.17" height="142" data-rot="30/11: 1 missão"><title>30/11: 1 missão</title></rect><rect class="alvo" x="327.30" y="4" width="7.17" height="142" data-rot="1/12: 0 missões"><title>1/12: 0 missões</title></rect><path class="barra" d="M335.48,146 V143.73 Q335.48,141.73 337.48,141.73 H338.65 Q340.65,141.73 340.65,143.73 V146 Z"/><rect class="alvo" x="334.48" y="4" width="7.17" height="142" data-rot="2/12: 1 missão"><title>2/12: 1 missão</title></rect><path class="barra" d="M342.65,146 V135.20 Q342.65,133.20 344.65,133.20 H345.83 Q347.83,133.20 347.83,135.20 V146 Z"/><rect class="alvo" x="341.65" y="4" width="7.17" height="142" data-rot="3/12: 3 missões"><title>3/12: 3 missões</title></rect><path class="barra" d="M349.83,146 V135.20 Q349.83,133.20 351.83,133.20 H353.00 Q355.00,133.20 355.00,135.20 V146 Z"/><rect class="alvo" x="348.83" y="4" width="7.17" height="142" data-rot="4/12: 3 missões"><title>4/12: 3 missões</title></rect><text class="eixo" x="356.0" y="160" text-anchor="end">4/12</text></svg><div class="dica" role="status"></div></div>
+<details class="tabela"><summary>Ver os números dia a dia</summary><table><thead><tr><th>Dia</th><th>Missões</th></tr></thead><tbody><tr><td>20/10</td><td>15</td></tr><tr><td>21/10</td><td>16</td></tr><tr><td>22/10</td><td>29</td></tr><tr><td>23/10</td><td>26</td></tr><tr><td>24/10</td><td>20</td></tr><tr><td>25/10</td><td>eleição</td></tr><tr><td>26/10</td><td>6</td></tr><tr><td>27/10</td><td>5</td></tr><tr><td>28/10</td><td>4</td></tr><tr><td>29/10</td><td>11</td></tr><tr><td>30/10</td><td>4</td></tr><tr><td>31/10</td><td>1</td></tr><tr><td>01/11</td><td>7</td></tr><tr><td>02/11</td><td>5</td></tr><tr><td>03/11</td><td>14</td></tr><tr><td>04/11</td><td>8</td></tr><tr><td>05/11</td><td>9</td></tr><tr><td>06/11</td><td>1</td></tr><tr><td>07/11</td><td>1</td></tr><tr><td>08/11</td><td>3</td></tr><tr><td>09/11</td><td>0</td></tr><tr><td>10/11</td><td>2</td></tr><tr><td>11/11</td><td>9</td></tr><tr><td>12/11</td><td>8</td></tr><tr><td>13/11</td><td>4</td></tr><tr><td>14/11</td><td>3</td></tr><tr><td>15/11</td><td>0</td></tr><tr><td>16/11</td><td>3</td></tr><tr><td>17/11</td><td>1</td></tr><tr><td>18/11</td><td>3</td></tr><tr><td>19/11</td><td>9</td></tr><tr><td>20/11</td><td>4</td></tr><tr><td>21/11</td><td>6</td></tr><tr><td>22/11</td><td>1</td></tr><tr><td>23/11</td><td>5</td></tr><tr><td>24/11</td><td>2</td></tr><tr><td>25/11</td><td>6</td></tr><tr><td>26/11</td><td>4</td></tr><tr><td>27/11</td><td>8</td></tr><tr><td>28/11</td><td>6</td></tr><tr><td>29/11</td><td>1</td></tr><tr><td>30/11</td><td>1</td></tr><tr><td>01/12</td><td>0</td></tr><tr><td>02/12</td><td>1</td></tr><tr><td>03/12</td><td>3</td></tr><tr><td>04/12</td><td>3</td></tr></tbody></table></details>
+</div>
+
+<div class="prints">
+<figure><a href="img/site-2026-10-23.jpg"><img src="img/site-2026-10-23.jpg" width="390" height="780" alt="O site no celular em 23/10, com 15 missões na noite e o aviso do Plano B"></a><figcaption>23/10, noite: 15 missões numa janela só.</figcaption></figure>
+<figure><a href="img/site-2026-10-25.jpg"><img src="img/site-2026-10-25.jpg" width="390" height="780" alt="O site no dia da eleição, com o aviso de que não haveria missões novas"></a><figcaption>25/10: dia de eleição. Página congelada, como manda a lei.</figcaption></figure>
+<figure><a href="img/site-2026-10-29.jpg"><img src="img/site-2026-10-29.jpg" width="390" height="780" alt="A página da Tropa da Erika Hilton em 29/10, com as missões da noite"></a><figcaption>29/10: estreia da Tropa da Erika Hilton.</figcaption></figure>
+</div>
+<p class="nota">Telas refeitas a partir dos resumos guardados, com o visual final do site.</p>
+
+<h2><span class="n">3</span>Por quê</h2>
+<h3>Deu certo porque</h3>
+<ul>
+<li>O robô lia o canal como qualquer seguidor. Sem acesso especial.</li>
+<li>A IA só resumia. Não inventava missão nem dava opinião.</li>
+<li>Não tinha placar nem ranking. Ninguém sabia quem cumpriu. De propósito.</li>
+<li>No dia da votação, nada de conteúdo novo. É lei, e a página respeitou.</li>
+</ul>
+<h3>Deu trabalho porque</h3>
+<ul>
+<li>O WhatsApp do computador às vezes atrasa. Teve mensagem chegando horas depois.</li>
+<li>Era um Mac em casa. Se ele reiniciava, tudo esperava alguém clicar em “Permitir”.</li>
+<li>Em dezembro, uma troca de chave travou a publicação. O site parou em 4/12.</li>
+</ul>
+
+<h2><span class="n">4</span>O que fica</h2>
+<p>Passada a eleição, o ritmo caiu: de 21 missões por dia para 4. O próprio Janones chamou o modelo de “democracia mitigada”, em entrevista ao Fantástico:</p>
+<blockquote><p>“Isso aqui é um modelo transitório, necessário pra gente vencer uma eleição.”</p>
+<cite>André Janones, Fantástico, 1/11/2026 · <a href="https://ndmais.com.br/politica/exercito-do-lula-janones-missoes-whatsapp-democracia-mitigada/" rel="noopener">reportagem do ND Mais</a></cite></blockquote>
+<p>A eleição foi vencida. O modelo era de transição. Este site também.</p>
+<p class="fecho">Se for preciso, ele volta.</p>
+</section>
+
+<footer>
+<p>Os canais continuam: <a href="https://whatsapp.com/channel/0029VbCbRfD7tkj88k3soZ0Y" rel="noopener">EXÉRCITO DO LULA</a> · <a href="https://whatsapp.com/channel/0029VaZFDSo8qJ01Vr2NNr1e" rel="noopener">Tropa da Erika Hilton com Lula</a>.</p>
+<p>Resumo não oficial · feito e mantido por Fred Melo, apoiador · arquivado em dezembro de 2026.</p>
+</footer>
+</main>
+<script>
+(function(){var c=document.querySelector('.graf-caixa');if(!c)return;var d=c.querySelector('.dica'),at=null;
+function mostra(r){if(at)at.classList.remove('ativo');at=r;r.classList.add('ativo');d.textContent=r.dataset.rot;
+var b=r.getBoundingClientRect(),k=c.getBoundingClientRect();d.style.left=Math.min(Math.max(b.left-k.left+b.width/2,60),k.width-60)+'px';
+d.style.top=(b.top-k.top+4)+'px';d.style.display='block';}
+function some(){if(at)at.classList.remove('ativo');at=null;d.style.display='none';}
+c.querySelectorAll('.alvo').forEach(function(r){r.addEventListener('mouseenter',function(){mostra(r)});
+r.addEventListener('click',function(){mostra(r)});});c.querySelector('svg').addEventListener('mouseleave',some);})();
+</script>
+</body>
+</html>
